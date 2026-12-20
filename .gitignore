@@ -1,0 +1,21 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pubxml
+*.pfx
+*.snk
+
+# Local settings, credentials and diagnostic output
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.dmp
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
